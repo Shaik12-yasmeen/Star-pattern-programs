@@ -1,0 +1,431 @@
+a='12345'
+b=''
+for  i in a:
+    b=b+i
+    print(b)
+
+
+output:
+1
+12
+123
+1234
+12345
+
+
+
+a=5
+b=''
+for  i in range(1,a+1):
+    b=b+str(i)
+    print(b)
+
+output:
+
+1
+12
+123
+1234
+12345
+
+
+a='12345'
+b=''
+for  i in a:
+    b=i+b
+    print(b)
+
+output:
+
+1
+21
+321
+4321
+54321
+
+
+a='12345'
+b=''
+for i in a[::-1]:
+    b=b+i
+    print(b)
+
+output:
+5
+54
+543
+5432
+54321
+
+
+
+a='12345'
+b=''
+for i in a[::-1]:
+    b=i+b
+    print(b)
+
+output:
+5
+45
+345
+2345
+12345
+
+n=5
+for i in range(n+1):
+    print('*'*i)
+
+
+output:
+
+*
+**
+***
+****
+*****
+
+
+n=6
+#range=start,stop,sep
+for i in range(n,0,-1):
+    print('*'*i)
+
+output:
+
+******
+*****
+****
+***
+**
+*
+
+
+
+n=4
+for i in range(n,0,-1):
+    print(str(i)*i)
+
+output:
+4444
+333
+22
+1
+
+
+
+num=5
+for i in range(n,0,-1):
+    print((str(i)+' ')*i)
+
+
+output:
+4 4 4 4 
+3 3 3 
+2 2 
+1 
+
+
+
+a='12345'
+b=''
+for  i in a:
+    b=b+i
+    print(b)
+
+output:
+1
+12
+123
+1234
+12345
+
+
+
+
+a='4321'
+b=''
+for i in a[::1]:
+    b=b+i+' '
+    print(b)
+
+
+output:
+
+4 
+4 3 
+4 3 2 
+4 3 2 1 
+
+
+
+num=5
+for i in range(num+1):
+    print((str(i)+' ')*i)
+
+output:
+1 
+2 2 
+3 3 3 
+4 4 4 4 
+5 5 5 5 5
+
+
+num=5
+for i in range(1,num+1):
+    for j in range(1,i+1):
+        print(j,end='  ')
+    print()
+
+output:
+1  
+1  2  
+1  2  3  
+1  2  3  4  
+1  2  3  4  5 
+
+
+
+num=5
+for i in range(1,num+1):
+    print(' '*(num-i),end='')
+    for j in range(1,i+1):
+        print(j,end=' ')
+    print()
+
+
+output:
+    1 
+   1 2 
+  1 2 3 
+ 1 2 3 4 
+1 2 3 4 5
+
+
+
+num = 5
+for i in range(1, num+1):
+    print(' ' * (num - i), end='')  # Leading spaces
+    for j in range(1, i+1):
+        print('*', end=' ')           # Space between numbers
+    print()  
+
+
+
+
+output:
+     * 
+   * * 
+  * * * 
+ * * * * 
+* * * * *
+
+
+
+
+n=5
+for i in range(1,n+1):
+    print(' '*(n-i),end='')
+    for j in range(1,i+1):
+        print(j,end=' ')
+    print()
+
+output:
+ 1 
+   1 2 
+  1 2 3 
+ 1 2 3 4 
+1 2 3 4 5
+
+
+
+1. Right-angled triangle
+n=5
+for i in range(n+1):
+    #print(
+    for j in range(1,i+1):
+        print(j,end=' ')
+    print() 
+
+
+output:
+
+
+1 
+1 2 
+1 2 3 
+1 2 3 4 
+1 2 3 4 5
+
+
+
+n=5
+for i in range(n+1):
+    print(' '*(n-i),end='')
+    for j in range(1,i+1):
+        print(j,end='')
+    print()
+
+
+output:
+   1
+   12
+  123
+ 1234
+12345
+
+
+
+
+n=5
+for i in range(n+1):
+    print(' '*(n-i),end='')
+    for j in range(1,i+1):
+        print(j,end=' ')
+    print() 
+
+
+output:
+
+   1 
+   1 2 
+  1 2 3 
+ 1 2 3 4 
+1 2 3 4 5 
+
+
+n=5
+for i in range(n+1):
+    for j in range(1,i+1):
+        print(str(j)*j,end=' ')
+    print()
+
+
+
+output:
+
+1 
+1 22 
+1 22 333 
+1 22 333 4444 
+1 22 333 4444 55555 
+
+
+n=5
+for i in range(n+1,0,-1):
+    print(' '*(n-i),end='')
+    for j in range(i,i+1):
+        print((str(j)+' ')*j,end='')
+    print() 
+
+
+
+output:
+6 6 6 6 6 6 
+5 5 5 5 5 
+ 4 4 4 4 
+  3 3 3 
+   2 2 
+    1 
+
+
+
+
+n=5
+for i in range(n+1,0,-1):
+    print('  '*(n-i),end=' ')
+    for j in range(i,i+1):
+        print((str(j)+' ')*j,end='')
+    print() 
+
+
+
+output:
+
+6 6 6 6 6 6 
+ 5 5 5 5 5 
+   4 4 4 4 
+     3 3 3 
+       2 2 
+         1 
+
+
+
+n=5
+for i in range(1,n+1):
+    print('  '*(n-i),end='')
+    for j in range(i,i+1):
+        print(('*'+' ')*j,end='')
+    print()
+
+
+output:
+       * 
+      * * 
+    * * * 
+  * * * * 
+* * * * *
+
+
+
+
+
+4. Pyramid
+
+
+n=5
+for i in range(1,n+1):
+    print(' '*(n-i),end='')
+    for j in range(i,i+1):
+        print('*'*((2*j)-1),end='')
+    print() 
+
+
+
+output:
+    *
+   ***
+  *****
+ *******
+*********
+
+
+
+n=5
+for i in range(n+1,0,-1):
+    print(' '*(n-i),end='')
+    for j in range(i,i+1):
+        print((str(j)+'')*((2*j)-2),end='')
+    print()
+
+output:
+
+
+6666666666
+55555555
+ 444444
+  3333
+   22
+
+
+
+n = 5
+num = 1
+
+for i in range(1, n+1):
+    print(str(num) * (2*i - 1))
+    num += 2
+
+
+
+output:
+
+1
+333
+55555
+7777777
+999999999
+
+
+
+
